@@ -1,0 +1,31 @@
+# Build output
+/build
+*.o
+*.d
+
+# Python
+__pycache__/
+
+# Debugging and profiling
+core
+core.*
+perf.data*
+flamegraph.svg
+
+# Runtime files
+*.pid
+*.log
+
+# Secrets (TLS keys)
+.env
+*.key
+*.pem
+
+# Editors and OS files
+/.idea
+/.vscode
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,20 @@
+{
+  "name": "ynginx-c",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "dev",
+  "runServices": ["dev", "nginx"],
+  "workspaceFolder": "/work",
+  "overrideCommand": true,
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools"],
+      "settings": {
+        "C_Cpp.default.cStandard": "c17",
+        "C_Cpp.default.compilerPath": "/usr/bin/gcc",
+        "C_Cpp.default.defines": ["_GNU_SOURCE"],
+        "C_Cpp.default.includePath": ["${workspaceFolder}/src", "${workspaceFolder}/tests/unit"],
+        "editor.formatOnSave": true
+      }
+    }
+  }
+}
